@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Database
+rag_metadata.db
+
+# Qdrant storage
+qdrant_data/
+
+# Pytest
+.pytest_cache/
